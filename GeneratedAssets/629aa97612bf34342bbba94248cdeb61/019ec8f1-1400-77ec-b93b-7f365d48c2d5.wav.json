@@ -1,0 +1,15 @@
+{
+    "asset": "629aa97612bf34342bbba94248cdeb61",
+    "fileName": "019ec8f1-1400-77ec-b93b-7f365d48c2d5.wav",
+    "prompt": "A satisfying success reward chime for completing a delivery. A bright ascending cash-register ka-ching with a happy sparkle, signaling points earned. Clean and rewarding, about one second.",
+    "negativePrompt": "",
+    "model": "elevenlabs-sound-effects-v2",
+    "modelName": "ElevenLabs Sound Effects V2",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "duration": 2.0,
+    "autoTrim": false,
+    "hasReference": false,
+    "voice": ""
+}

@@ -1,0 +1,15 @@
+{
+    "asset": "fff149f37c5aaa9459d1e8031f89676a",
+    "fileName": "019ec8f1-2e0d-7749-a242-c3e92f604aa0.mp3",
+    "prompt": "Upbeat, energetic arcade driving game background music. Fast-paced, playful, retro synth-pop with a catchy bouncy melody, driving drum beat, and a fun city-courier vibe. Loopable, light and cheerful, no vocals.",
+    "negativePrompt": "",
+    "model": "google-lyria-3-clip",
+    "modelName": "Google Lyria 3 Clip",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "duration": 10.0,
+    "autoTrim": false,
+    "hasReference": false,
+    "voice": ""
+}

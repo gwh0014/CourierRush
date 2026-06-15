@@ -1,0 +1,15 @@
+{
+    "asset": "12b37f82f834ac64f95b17738c486ecf",
+    "fileName": "019ec8f1-282a-72e8-ba9a-cc272a7e7408.wav",
+    "prompt": "A short, bright, cheerful pickup/collect blip. A quick positive coin-like chime indicating a package was grabbed. Crisp and clean, about half a second.",
+    "negativePrompt": "",
+    "model": "elevenlabs-sound-effects-v2",
+    "modelName": "ElevenLabs Sound Effects V2",
+    "customSeed": -1,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "duration": 1.0,
+    "autoTrim": false,
+    "hasReference": false,
+    "voice": ""
+}
